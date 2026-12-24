@@ -1,0 +1,1 @@
+{"trailList": [{"Name": "org-trail", "TrailARN": "arn:aws:cloudtrail:us-east-1:111122223333:trail/org-trail", "IsMultiRegionTrail": true, "LogFileValidationEnabled": true}]}
