@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+# Real evidence and reports are sensitive. Never commit them.
+/evidence*/
+/report*.md
+/exceptions*.json
