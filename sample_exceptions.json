@@ -1,0 +1,6 @@
+[
+  {"control": "IAM-04", "resource": "deploy-bot/key-1", "reason": "Migration to an IAM role is scheduled for January",
+   "approved_by": "Head of Platform", "expires": "2027-01-31"},
+  {"control": "DAT-02", "resource": "vol-0bbb2222", "reason": "Test data only; volume due to be retired",
+   "approved_by": "Data Owner", "expires": "2026-10-31"}
+]
